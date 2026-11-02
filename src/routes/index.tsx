@@ -24,6 +24,7 @@ import {
 } from "lucide-react";
 import { useT } from "@/lib/i18n";
 import { LangToggle } from "@/components/lang-toggle";
+import { GoogleReviews } from "@/components/google-reviews";
 
 const VEHICLE_DATA: Record<string, string[]> = {
   Audi: [
@@ -150,6 +151,7 @@ function Index() {
       <Services />
       <About />
       <WhyChooseMe />
+      <GoogleReviews />
       <FAQ />
       <Contact />
       <Footer />
