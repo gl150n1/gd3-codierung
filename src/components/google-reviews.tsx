@@ -137,7 +137,7 @@ export function GoogleReviews() {
             href={writeHref}
             target="_blank"
             rel="noreferrer"
-            className="inline-flex justify-center items-center px-5 py-3 rounded-md ring-1 ring-hairline-strong text-sm font-medium hover:bg-surface transition-colors"
+            className="inline-flex justify-center items-center px-5 py-3 rounded-md ring-1 ring-border text-sm font-medium hover:bg-surface transition-colors"
           >
             {c.write}
           </a>
