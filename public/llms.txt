@@ -1,0 +1,30 @@
+# GD3 Codierung
+
+> Unabhängiger, lokaler Anbieter für VCDS Diagnose, ODIS Fahrzeugdiagnose und BMW Codierung (F- und G-Serie) in 12159 Berlin – Friedenau.
+
+## Standort & Einsatzgebiet
+- Standort: 12159 Berlin – Friedenau, Deutschland
+- Einsatzgebiet: Berlin und Umgebung
+- Mobiler Service: Mobiler Service in Berlin und Umgebung – Anfahrtskosten auf Anfrage.
+- Status: Unabhängiger, herstellerunabhängiger Spezialist für Fahrzeugdiagnose und Fahrzeugcodierung.
+
+## Angebotene Dienstleistungen
+- VCDS Berlin: VCDS Diagnose, Steuergeräte-Codierung, Anpassungen und Fehlercode-Analyse für VW, Audi, Skoda und Seat.
+- ODIS Berlin / ODIS Fahrzeugdiagnose Berlin: Tiefgehende, geführte Fahrzeugdiagnose auf Herstellerniveau für Fahrzeuge der Volkswagen-Gruppe (VW, Audi, Skoda, Seat).
+- BMW Codierung Berlin (F- und G-Serie): Individuelle Fahrzeugcodierung und Freischaltung zulässiger Komfort-, Anzeige- und Lichtfunktionen für BMW Modelle der F- und G-Serie.
+- Audi und VW Codierung Berlin: Hidden Features, Digital Cockpit, Apple CarPlay / Android Auto (MIB2/MIB3), Retrofit-Codierung und Steuergeräte-Anpassung.
+- Mobile Fahrzeugdiagnose Berlin: Vor-Ort-Diagnose und Codierung in Berlin und Umgebung (Anfahrtskosten auf Anfrage).
+
+Alle Arbeiten erfolgen reversibel mit vorherigem Steuergeräte-Backup, TÜV-konform und im Rahmen der gesetzlichen Vorschriften.
+
+## Kontakt
+- Inhaber: Glison Doci (GD3 Codierung)
+- Telefon / WhatsApp: +49 1573 4685334
+- E-Mail: gd3.codierung@gmail.com
+- Website: https://gd3-codierung.lovable.app/
+
+## Seiten
+- Startseite: https://gd3-codierung.lovable.app/
+- Preise & Leistungen: https://gd3-codierung.lovable.app/preise
+- Impressum: https://gd3-codierung.lovable.app/impressum
+- Datenschutzerklärung: https://gd3-codierung.lovable.app/datenschutz

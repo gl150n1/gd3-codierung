@@ -5,13 +5,22 @@ import { LangToggle } from "@/components/lang-toggle";
 export const Route = createFileRoute("/datenschutz")({
   head: () => {
     const t = (typeof window !== "undefined" ? (window as any).__GD3_T__ : undefined) as ReturnType<typeof useT> | undefined;
+    const title = t?.datenschutz.metaTitle ?? "Datenschutzerklärung — GD3 Codierung Berlin";
+    const description =
+      t?.datenschutz.metaDesc ??
+      "Informationen zum Datenschutz und zur Verarbeitung personenbezogener Daten bei GD3 Codierung in 12159 Berlin – Friedenau.";
     return {
       meta: [
-        { title: t?.datenschutz.metaTitle ?? "Datenschutzerklärung — GD3 Codierung Würzburg" },
-        { name: "description", content: t?.datenschutz.metaDesc ?? "Informationen zum Datenschutz und zur Verarbeitung personenbezogener Daten bei GD3 Codierung in Würzburg." },
+        { title },
+        { name: "description", content: description },
+        { property: "og:title", content: title },
+        { property: "og:description", content: description },
+        { property: "og:url", content: "https://gd3-codierung.lovable.app/datenschutz" },
+        { property: "og:type", content: "website" },
+        { name: "twitter:card", content: "summary" },
         { name: "robots", content: "index,follow" },
       ],
-      links: [{ rel: "canonical", href: "/datenschutz" }],
+      links: [{ rel: "canonical", href: "https://gd3-codierung.lovable.app/datenschutz" }],
     };
   },
   component: Datenschutz,

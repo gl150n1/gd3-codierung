@@ -24,7 +24,6 @@ import {
 } from "lucide-react";
 import { useT } from "@/lib/i18n";
 import { LangToggle } from "@/components/lang-toggle";
-import { GoogleReviews } from "@/components/google-reviews";
 
 const VEHICLE_DATA: Record<string, string[]> = {
   Audi: [
@@ -34,6 +33,15 @@ const VEHICLE_DATA: Record<string, string[]> = {
     "e-tron", "e-tron GT",
     "RS3", "RS4", "RS5", "RS6", "RS7",
     "S3", "S4", "S5", "S6", "S7", "S8",
+  ],
+  BMW: [
+    "1er (F20 / F21 / F40)", "2er (F22 / F23 / F44 / G42)",
+    "3er (F30 / F31 / F34 / G20 / G21)", "4er (F32 / F33 / F36 / G22 / G23 / G26)",
+    "5er (F10 / F11 / G30 / G31 / G60)", "6er (F06 / F12 / F13 / G32)",
+    "7er (F01 / G11 / G12 / G70)", "8er (G14 / G15 / G16)",
+    "X1 (F48 / U11)", "X2 (F39)", "X3 (F25 / G01)", "X4 (F26 / G02)",
+    "X5 (F15 / G05)", "X6 (F16 / G06)", "X7 (G07)", "Z4 (G29)",
+    "M-Modelle (F- / G-Serie)",
   ],
   Porsche: [
     "911", "718 Boxster", "718 Cayman",
@@ -64,42 +72,128 @@ const VEHICLE_DATA: Record<string, string[]> = {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "VCDS Coding & Auto Programmierung Würzburg & Berlin — GD3 Diagnose" },
+      { title: "VCDS, ODIS & BMW Codierung Berlin | GD3 Codierung" },
       {
         name: "description",
         content:
-          "VCDS Coding, Diagnose & Freischaltung versteckter Funktionen in Würzburg & Berlin. Spezialist für VW, Audi, Skoda, Seat. Retrofit-Codierung, Fehleranalyse, faire Preise.",
+          "GD3 Codierung in 12159 Berlin. VCDS, ODIS Fahrzeugdiagnose und BMW Codierung. Mobiler Service in Berlin und Umgebung.",
       },
-      { name: "keywords", content: "VCDS Würzburg, VCDS Berlin, Auto coding Würzburg, Auto coding Berlin, Audi coding Würzburg, Audi coding Berlin, VW Diagnose Würzburg, VW Diagnose Berlin, Skoda Codierung, Seat Codierung, Retrofit Würzburg, Retrofit Berlin" },
-      { property: "og:title", content: "VCDS Coding & Auto Programmierung Würzburg & Berlin — GD3" },
+      {
+        name: "keywords",
+        content:
+          "VCDS Berlin, ODIS Berlin, ODIS Diagnose Berlin, BMW Codierung Berlin, BMW F-Serie Codierung, BMW G-Serie Codierung, Fahrzeugcodierung Berlin, Fahrzeugdiagnose Berlin, Audi und VW Codierung Berlin, Mobile Fahrzeugdiagnose Berlin, 12159 Berlin Friedenau",
+      },
+      { name: "robots", content: "index, follow, max-snippet:-1, max-image-preview:large" },
+      { property: "og:title", content: "VCDS, ODIS & BMW Codierung Berlin | GD3 Codierung" },
       {
         property: "og:description",
         content:
-          "Professionelle Fahrzeugdiagnose, VCDS Codierung und Feature-Freischaltung für VW, Audi, Skoda, Seat in Würzburg & Berlin.",
+          "GD3 Codierung in 12159 Berlin. VCDS, ODIS Fahrzeugdiagnose und BMW Codierung. Mobiler Service in Berlin und Umgebung.",
       },
-      { property: "og:image", content: heroImage },
+      { property: "og:url", content: "https://gd3-codierung.lovable.app/" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:image", content: heroImage },
+      { name: "twitter:title", content: "VCDS, ODIS & BMW Codierung Berlin | GD3 Codierung" },
+      {
+        name: "twitter:description",
+        content:
+          "GD3 Codierung in 12159 Berlin. VCDS, ODIS Fahrzeugdiagnose und BMW Codierung. Mobiler Service in Berlin und Umgebung.",
+      },
     ],
-    links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://gd3-codierung.lovable.app/" }],
     scripts: [
       {
         type: "application/ld+json",
         children: JSON.stringify({
           "@context": "https://schema.org",
-          "@type": "AutoRepair",
-          name: "GD3 Fahrzeugdiagnose",
-          description:
-            "VCDS Coding, Diagnose und Programmierung für VW, Audi, Skoda und Seat in Würzburg & Berlin.",
-          areaServed: ["Würzburg", "Berlin"],
-          address: {
-            "@type": "PostalAddress",
-            addressLocality: "Würzburg",
-            addressCountry: "DE",
-          },
-          telephone: "+49 1573 4685334",
-          email: "gd3.codierung@gmail.com",
+          "@graph": [
+            {
+              "@type": "AutoRepair",
+              "@id": "https://gd3-codierung.lovable.app/#business",
+              name: "GD3 Codierung",
+              url: "https://gd3-codierung.lovable.app/",
+              description:
+                "Unabhängiger lokaler Anbieter in 12159 Berlin – Friedenau für VCDS Berlin, ODIS Fahrzeugdiagnose Berlin, BMW Codierung (F- und G-Serie), Audi und VW Codierung sowie mobile Fahrzeugdiagnose in Berlin und Umgebung. Mobiler Service in Berlin und Umgebung – Anfahrtskosten auf Anfrage.",
+              address: {
+                "@type": "PostalAddress",
+                postalCode: "12159",
+                addressLocality: "Berlin",
+                addressRegion: "Berlin",
+                addressCountry: "DE",
+              },
+              geo: {
+                "@type": "GeoCoordinates",
+                latitude: 52.4721,
+                longitude: 13.3292,
+              },
+              areaServed: [
+                { "@type": "City", name: "Berlin" },
+                { "@type": "Place", name: "Berlin-Friedenau" },
+                { "@type": "AdministrativeArea", name: "Berlin und Umgebung" },
+              ],
+              telephone: "+49 1573 4685334",
+              email: "gd3.codierung@gmail.com",
+              priceRange: "€€",
+              knowsAbout: [
+                "VCDS Berlin",
+                "ODIS Berlin",
+                "ODIS Diagnose Berlin",
+                "BMW Codierung Berlin",
+                "BMW F-Serie Codierung",
+                "BMW G-Serie Codierung",
+                "Fahrzeugcodierung Berlin",
+                "Fahrzeugdiagnose Berlin",
+                "Audi und VW Codierung Berlin",
+                "Mobile Fahrzeugdiagnose Berlin",
+              ],
+              hasOfferCatalog: {
+                "@type": "OfferCatalog",
+                name: "Fahrzeugdiagnose & Fahrzeugcodierung in Berlin",
+                itemListElement: [
+                  {
+                    "@type": "Offer",
+                    itemOffered: {
+                      "@type": "Service",
+                      name: "VCDS Diagnose & Codierung Berlin",
+                      description: "VCDS Diagnose, Steuergeräte-Codierung und Anpassungen für VW, Audi, Skoda und Seat in Berlin.",
+                    },
+                  },
+                  {
+                    "@type": "Offer",
+                    itemOffered: {
+                      "@type": "Service",
+                      name: "ODIS Fahrzeugdiagnose Berlin",
+                      description: "Herstellerorientierte ODIS Fahrzeugdiagnose, Fehlersuche und Steuergeräte-Analyse für VW, Audi, Skoda und Seat in Berlin.",
+                    },
+                  },
+                  {
+                    "@type": "Offer",
+                    itemOffered: {
+                      "@type": "Service",
+                      name: "BMW Codierung Berlin (F- und G-Serie)",
+                      description: "Professionelle Fahrzeugcodierung und Freischaltung zulässiger Komfortfunktionen für BMW F- und G-Serie in Berlin.",
+                    },
+                  },
+                  {
+                    "@type": "Offer",
+                    itemOffered: {
+                      "@type": "Service",
+                      name: "Mobile Fahrzeugdiagnose Berlin",
+                      description: "Mobiler Service in Berlin und Umgebung – Anfahrtskosten auf Anfrage.",
+                    },
+                  },
+                ],
+              },
+            },
+            {
+              "@type": "WebSite",
+              "@id": "https://gd3-codierung.lovable.app/#website",
+              url: "https://gd3-codierung.lovable.app/",
+              name: "GD3 Codierung",
+              inLanguage: ["de-DE", "en"],
+              publisher: { "@id": "https://gd3-codierung.lovable.app/#business" },
+            },
+          ],
         }),
       },
     ],
@@ -107,8 +201,8 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const serviceIcons = [Activity, Wrench, Sparkles, Cpu, AlertCircle, Car];
-const serviceCodes = ["01 / VCDS", "02 / CODING", "03 / HIDDEN", "04 / RETROFIT", "05 / ANALYSIS", "06 / VAG"];
+const serviceIcons = [Activity, Cpu, Car, Sparkles, Wrench, AlertCircle];
+const serviceCodes = ["01 / VCDS", "02 / ODIS", "03 / BMW F & G", "04 / HIDDEN", "05 / RETROFIT", "06 / DIAGNOSE"];
 
 function WhatsAppFloat() {
   return (
@@ -151,7 +245,6 @@ function Index() {
       <Services />
       <About />
       <WhyChooseMe />
-      <GoogleReviews />
       <FAQ />
       <Contact />
       <Footer />
@@ -296,7 +389,7 @@ function Services() {
         <SectionHeader eyebrow={t.servicesHeader.eyebrow} title={t.servicesHeader.title} />
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-[var(--hairline-strong)] ring-1 ring-hairline mt-12">
           {t.services.map((s, i) => {
-            const Icon = serviceIcons[i];
+            const Icon = serviceIcons[i] ?? Activity;
             return (
               <article key={i} className="group bg-background p-8 flex flex-col gap-4 hover:bg-surface transition-colors">
                 <div className="flex items-center justify-between">
@@ -567,7 +660,7 @@ function Footer() {
             <span className="text-[10px] font-mono text-muted-foreground uppercase tracking-widest">{t.footer.contact}</span>
             <a href="mailto:gd3.codierung@gmail.com" className="text-sm hover:text-accent-blue transition-colors">gd3.codierung@gmail.com</a>
             <a href="tel:+4915734685334" className="text-sm hover:text-accent-blue transition-colors">+49 1573 4685334</a>
-            <span className="text-sm text-muted-foreground">Würzburg & Berlin, DE</span>
+            <span className="text-sm text-muted-foreground">12159 Berlin – Friedenau, DE</span>
           </div>
           <div className="flex flex-col gap-3">
             <span className="text-[10px] font-mono text-muted-foreground uppercase tracking-widest">{t.footer.legal}</span>
@@ -578,7 +671,7 @@ function Footer() {
         </div>
         <div className="mt-12 pt-6 border-t border-hairline flex flex-wrap justify-between items-center gap-2">
           <span className="text-[10px] font-mono text-zinc-600">{t.footer.copyright}</span>
-          <span className="text-[10px] font-mono text-zinc-600">49.7913° N · 9.9533° E</span>
+          <span className="text-[10px] font-mono text-zinc-600">52.4721° N · 13.3292° E</span>
         </div>
       </div>
     </footer>

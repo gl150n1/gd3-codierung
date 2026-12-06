@@ -6,18 +6,23 @@ import { LangToggle } from "@/components/lang-toggle";
 export const Route = createFileRoute("/preise")({
   head: () => ({
     meta: [
-      { title: "Preise — VCDS Coding & Fahrzeugoptimierung Würzburg & Berlin | GD3" },
+      { title: "Preise — VCDS, ODIS & BMW Codierung Berlin | GD3 Codierung" },
       {
         name: "description",
         content:
-          "Transparente Festpreise für VCDS Codierung, Feature-Freischaltung, Retrofit und Diagnose in Würzburg & Berlin. VW, Audi, Skoda, Seat.",
+          "Transparente Preise für VCDS Diagnose, ODIS Fahrzeugdiagnose, Audi & VW Codierung sowie BMW F- & G-Serie Codierung in 12159 Berlin – Friedenau. Mobiler Service in Berlin und Umgebung – Anfahrtskosten auf Anfrage.",
       },
       { name: "robots", content: "index,follow" },
-      { property: "og:title", content: "Preise — GD3 Codierung Würzburg & Berlin" },
-      { property: "og:description", content: "Festpreise für Codierung, Retrofit und Diagnose in Würzburg & Berlin." },
+      { property: "og:title", content: "Preise — VCDS, ODIS & BMW Codierung Berlin | GD3 Codierung" },
+      {
+        property: "og:description",
+        content: "Transparente Preise für VCDS, ODIS Fahrzeugdiagnose und BMW Codierung in 12159 Berlin – Friedenau.",
+      },
+      { property: "og:url", content: "https://gd3-codierung.lovable.app/preise" },
       { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
-    links: [{ rel: "canonical", href: "/preise" }],
+    links: [{ rel: "canonical", href: "https://gd3-codierung.lovable.app/preise" }],
   }),
   component: Preise,
 });

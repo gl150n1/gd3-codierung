@@ -5,13 +5,22 @@ import { LangToggle } from "@/components/lang-toggle";
 export const Route = createFileRoute("/impressum")({
   head: () => {
     const t = (typeof window !== "undefined" ? (window as any).__GD3_T__ : undefined) as ReturnType<typeof useT> | undefined;
+    const title = t?.impressum.metaTitle ?? "Impressum — GD3 Codierung Berlin";
+    const description =
+      t?.impressum.metaDesc ??
+      "Impressum und Anbieterkennzeichnung von GD3 Codierung, Glison Doci, 12159 Berlin – Friedenau.";
     return {
       meta: [
-        { title: t?.impressum.metaTitle ?? "Impressum — GD3 Codierung Würzburg" },
-        { name: "description", content: t?.impressum.metaDesc ?? "Impressum und Anbieterkennzeichnung von GD3 Codierung, Glison Doci, Würzburg." },
+        { title },
+        { name: "description", content: description },
+        { property: "og:title", content: title },
+        { property: "og:description", content: description },
+        { property: "og:url", content: "https://gd3-codierung.lovable.app/impressum" },
+        { property: "og:type", content: "website" },
+        { name: "twitter:card", content: "summary" },
         { name: "robots", content: "index,follow" },
       ],
-      links: [{ rel: "canonical", href: "/impressum" }],
+      links: [{ rel: "canonical", href: "https://gd3-codierung.lovable.app/impressum" }],
     };
   },
   component: Impressum,
@@ -45,7 +54,7 @@ function Impressum() {
           <p className="text-base leading-relaxed">
             Glison Doci<br />
             GD3 Codierung<br />
-            97074 Würzburg<br />
+            12159 Berlin – Friedenau<br />
             Deutschland
           </p>
         </section>
@@ -72,7 +81,7 @@ function Impressum() {
           <h2 className="text-sm font-mono uppercase tracking-widest text-muted-foreground">{t.impressum.sectionContent}</h2>
           <p className="text-base leading-relaxed">
             Glison Doci<br />
-            97074 Würzburg
+            12159 Berlin – Friedenau
           </p>
         </section>
 
