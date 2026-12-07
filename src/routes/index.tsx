@@ -21,12 +21,15 @@ import {
   Check,
   Sun,
   Moon,
+  ExternalLink,
+  MessageSquare,
 } from "lucide-react";
 import { useT } from "@/lib/i18n";
 import { LangToggle } from "@/components/lang-toggle";
+import { Button } from "@/components/ui/button";
 
 import { VEHICLE_DATA } from "@/lib/vehicles";
-import { businessAddress } from "@/lib/business-profile";
+import { businessAddress, googleMapsReviewsUrl } from "@/lib/business-profile";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -40,7 +43,7 @@ export const Route = createFileRoute("/")({
       {
         name: "keywords",
         content:
-          "VCDS Berlin, ODIS Berlin, ODIS Diagnose Berlin, BMW Codierung Berlin, BMW F-Serie Codierung, BMW G-Serie Codierung, Fahrzeugcodierung Berlin, Fahrzeugdiagnose Berlin, Audi und VW Codierung Berlin, Mobile Fahrzeugdiagnose Berlin, 12159 Berlin",
+          "VCDS Berlin, ODIS Berlin, VCP Berlin, VAG CAN PRO Berlin, ODIS Diagnose Berlin, BMW Codierung Berlin, BMW F-Serie Codierung, BMW G-Serie Codierung, Fahrzeugcodierung Berlin, Fahrzeugdiagnose Berlin, Audi und VW Codierung Berlin, Mobile Fahrzeugdiagnose Berlin, 12159 Berlin",
       },
       { name: "robots", content: "index, follow, max-snippet:-1, max-image-preview:large" },
       { property: "og:title", content: "VCDS, ODIS & BMW Codierung Berlin | GD3 Codierung" },
@@ -81,6 +84,7 @@ export const Route = createFileRoute("/")({
               telephone: "+49 1573 4685334",
               email: "gd3.codierung@gmail.com",
               knowsAbout: [
+                "VCP (VAG CAN PRO)",
                 "VCDS Berlin",
                 "ODIS Berlin",
                 "ODIS Diagnose Berlin",
@@ -191,6 +195,7 @@ function Index() {
       <Services />
       <About />
       <WhyChooseMe />
+      <CustomerReviewsLink />
       <FAQ />
       <Contact />
       <Footer />
@@ -415,6 +420,27 @@ function WhyChooseMe() {
             </div>
           ))}
         </div>
+      </div>
+    </section>
+  );
+}
+
+function CustomerReviewsLink() {
+  const t = useT();
+  return (
+    <section id="customer-reviews" className="py-16 border-b border-hairline">
+      <div className="max-w-6xl mx-auto px-6 flex flex-col md:flex-row md:items-center md:justify-between gap-8">
+        <div className="flex flex-col gap-4">
+          <SectionHeader eyebrow={t.customerReviews.eyebrow} title={t.customerReviews.title} />
+          <p className="text-sm text-muted-foreground leading-relaxed max-w-[60ch]">{t.customerReviews.body}</p>
+        </div>
+        <Button asChild variant="outline" className="self-start md:self-center h-auto py-3 whitespace-normal text-left shrink-0 max-w-full">
+          <a href={googleMapsReviewsUrl} target="_blank" rel="noopener noreferrer">
+            <MessageSquare aria-hidden="true" />
+            {t.customerReviews.action}
+            <ExternalLink aria-hidden="true" />
+          </a>
+        </Button>
       </div>
     </section>
   );

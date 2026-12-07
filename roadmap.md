@@ -1,5 +1,8 @@
 # Roadmap
 
+- [ ] Add a neutral DE/EN customer-review invitation using the user's new Google Maps link, without embedded or invented reviews.
+- [ ] Mention VCP by name alongside existing tools and verify the link and DE/EN display.
+
 - [x] Remove the erroneous Google Reviews section and its API files.
 - [x] Present VCDS, ODIS Fahrzeugdiagnose and BMW F-/G-Serie Codierung prominently within the existing homepage design.
 - [x] Include BMW F-/G-Serie in the existing dependent vehicle selector; preserve contact, theme, language, FAQ and price functionality.

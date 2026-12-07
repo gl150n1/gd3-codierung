@@ -1,9 +1,13 @@
 import { describe, expect, test } from "bun:test";
-import { businessAddress, mobileServicePolicy } from "./business-profile.ts";
+import { businessAddress, mobileServicePolicy, googleMapsReviewsUrl } from "./business-profile.ts";
 import { VEHICLE_DATA } from "./vehicles.ts";
 import { dict } from "./i18n.ts";
 
 describe("GD3 business rules", () => {
+  test("customer reviews use the Google Maps listing supplied by the owner", () => {
+    expect(googleMapsReviewsUrl).toBe("https://maps.app.goo.gl/YsCLTxZCHw79fgZ88");
+  });
+
   test("the business location is 12159 Berlin", () => {
     expect(businessAddress.postalCode).toBe("12159");
     expect(businessAddress.addressLocality).toBe("Berlin");

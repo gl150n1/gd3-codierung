@@ -58,7 +58,7 @@ export const dict = {
       text: mobileServiceDescriptions.de,
     },
     hero: {
-      badge: "VCDS · ODIS · BMW F- & G-Serie · 12159 Berlin",
+      badge: "VCDS · ODIS · VCP · BMW F- & G-Serie · 12159 Berlin",
       title1: "VCDS, ODIS &",
       title2: "BMW Codierung",
       title3: "in Berlin.",
@@ -98,13 +98,19 @@ export const dict = {
       eyebrow: "Warum GD3",
       title: "Sechs Gründe, die für sich sprechen.",
       items: [
-        { title: "VCDS, ODIS & BMW Tools", body: "Originale VCDS-Lizenz, professionelle ODIS Fahrzeugdiagnose für die VAG-Gruppe sowie spezialisierte Codier-Software für BMW F- und G-Serie." },
+        { title: "VCDS, ODIS, VCP & BMW Tools", body: "Originale VCDS-Lizenz, professionelle ODIS Fahrzeugdiagnose und VCP (VAG CAN PRO) für die VAG-Gruppe sowie spezialisierte Codier-Software für BMW F- und G-Serie." },
         { title: "Faire & transparente Preise", body: "Klare Festpreise pro Leistung — ohne versteckte Kosten. Anfahrtskosten für den mobilen Service nennen wir transparent auf Anfrage." },
         { title: "Schnelle Termine in Berlin", body: "Meist innerhalb von 24 Stunden — flexibel am Standort 12159 Berlin oder mobil in Berlin und Umgebung." },
         { title: "Unabhängig & lokal vor Ort", body: "Persönlicher, herstellerunabhängiger Spezialist direkt in 12159 Berlin." },
         { title: "Klare Kommunikation", body: "Verständliche Erklärung jeder Diagnose und Codierung — vor und nach der Arbeit." },
         { title: "Sicher & rechtlich zulässig", body: "Vollständiges Backup vor jeder Codierung. Ausschließlich zulässige, reversible und TÜV-konforme Anpassungen." },
       ],
+    },
+    customerReviews: {
+      eyebrow: "Kundenbewertungen",
+      title: "Was Kunden über GD3 Codierung sagen.",
+      body: "Lesen Sie die Erfahrungen unserer Kunden mit GD3 Codierung in Berlin direkt auf Google.",
+      action: "Bewertungen auf Google ansehen",
     },
     faq: {
       eyebrow: "FAQ",
@@ -238,7 +244,7 @@ export const dict = {
       text: mobileServiceDescriptions.en,
     },
     hero: {
-      badge: "VCDS · ODIS · BMW F & G Series · 12159 Berlin",
+      badge: "VCDS · ODIS · VCP · BMW F & G Series · 12159 Berlin",
       title1: "VCDS, ODIS &",
       title2: "BMW Coding",
       title3: "in Berlin.",
@@ -278,13 +284,19 @@ export const dict = {
       eyebrow: "Why GD3",
       title: "Six reasons that speak for themselves.",
       items: [
-        { title: "VCDS, ODIS & BMW tools", body: "Genuine VCDS licence, professional ODIS vehicle diagnostics for VAG models and dedicated coding software for BMW F & G series." },
+        { title: "VCDS, ODIS, VCP & BMW tools", body: "Genuine VCDS licence, professional ODIS vehicle diagnostics and VCP (VAG CAN PRO) for VAG models, plus dedicated coding software for BMW F & G series." },
         { title: "Fair & transparent pricing", body: "Clear flat rates per service — no hidden fees. Mobile service travel costs are quoted transparently on request." },
         { title: "Fast appointments in Berlin", body: "Usually within 24 hours — at 12159 Berlin or mobile across Berlin and surrounding areas." },
         { title: "Independent & local", body: "Personal, brand-independent specialist based right in 12159 Berlin." },
         { title: "Clear communication", body: "Clear explanation of every diagnostic finding and coding change — before and after the work." },
         { title: "Safe & legally compliant", body: "Full backup before every coding. Exclusively compliant, reversible and TÜV-safe adjustments." },
       ],
+    },
+    customerReviews: {
+      eyebrow: "Customer reviews",
+      title: "What customers say about GD3 Codierung.",
+      body: "Read our customers’ experiences with GD3 Codierung in Berlin directly on Google.",
+      action: "View reviews on Google",
     },
     faq: {
       eyebrow: "FAQ",

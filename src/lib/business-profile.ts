@@ -1,3 +1,5 @@
+export const googleMapsReviewsUrl = "https://maps.app.goo.gl/YsCLTxZCHw79fgZ88";
+
 export const businessAddress = {
   "@type": "PostalAddress",
   postalCode: "12159",
