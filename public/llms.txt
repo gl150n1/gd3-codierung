@@ -15,7 +15,7 @@
 - Audi und VW Codierung Berlin: Hidden Features, Digital Cockpit, Apple CarPlay / Android Auto (MIB2/MIB3), Retrofit-Codierung und Steuergeräte-Anpassung.
 - Mobile Fahrzeugdiagnose Berlin: Vor-Ort-Diagnose und Codierung in Berlin und Umgebung (Anfahrtskosten auf Anfrage).
 
-Alle Arbeiten erfolgen reversibel mit vorherigem Steuergeräte-Backup, TÜV-konform und im Rahmen der gesetzlichen Vorschriften.
+Die Umsetzbarkeit und Zulässigkeit jeder Änderung wird anhand von Fahrzeugmodell, Ausstattung und geltenden Vorschriften geprüft. Verfügbare Originaldaten werden vor einer Codierung gesichert. Sicherheits- und emissionsrelevante Schutzfunktionen werden nicht deaktiviert. Eine gegebenenfalls erforderliche Abnahme wird vorab besprochen.
 
 ## Kontakt
 - Inhaber: Glison Doci (GD3 Codierung)

@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from "react";
+import { mobileServiceDescriptions } from "./business-profile";
 
 export type Lang = "de" | "en";
 
@@ -42,7 +43,7 @@ export function useLang(): Lang {
   );
 }
 
-const dict = {
+export const dict = {
   de: {
     nav: {
       services: "Services",
@@ -54,7 +55,7 @@ const dict = {
       backHome: "← Startseite",
     },
     banner: {
-      text: "Mobiler Service in Berlin und Umgebung – Anfahrtskosten auf Anfrage.",
+      text: mobileServiceDescriptions.de,
     },
     hero: {
       badge: "VCDS · ODIS · BMW F- & G-Serie · 12159 Berlin – Friedenau",
@@ -84,7 +85,7 @@ const dict = {
       title1: "Unabhängiger Anbieter in Berlin.",
       title2: "Präzision in Diagnose & Codierung.",
       p1: "GD3 Codierung ist Ihr unabhängiger, lokaler Ansprechpartner für Fahrzeugdiagnose und Fahrzeugcodierung in 12159 Berlin – Friedenau. Spezialisiert auf VCDS Berlin, ODIS Fahrzeugdiagnose für VW, Audi, Skoda und Seat sowie BMW Codierung der F- und G-Serie — persönlich, transparent und ohne Vertragswerkstatt-Aufschlag.",
-      p2: "Jedes Fahrzeug bekommt die Zeit, die es braucht. Vor jeder Codierung sichern wir die originalen Steuergeräte-Daten; alle Arbeiten erfolgen reversibel, TÜV-konform und im Rahmen der gesetzlichen Vorschriften.",
+      p2: "Jedes Fahrzeug bekommt die Zeit, die es braucht. Wir prüfen die gewünschten Änderungen anhand von Modell, Ausstattung und gesetzlichen Vorschriften. Vor der Codierung sichern wir die verfügbaren Originaldaten. Sicherheits- und emissionsrelevante Schutzfunktionen werden nicht deaktiviert.",
       onSite: "Mobiler Service",
       onSiteTitle1: "Mobiler Service in",
       onSiteTitle2: "Berlin und Umgebung",
@@ -113,7 +114,9 @@ const dict = {
         { q: "Was ist der Unterschied zwischen VCDS und ODIS Fahrzeugdiagnose?", a: "VCDS eignet sich ideal für schnelle Fahrzeugdiagnose, Fehlerspeicher-Auslesung sowie Audi und VW Codierung in Berlin. ODIS ermöglicht zusätzlich eine tiefgehende, geführte Fahrzeugdiagnose auf Herstellerniveau für komplexe Fehlerbilder und Steuergeräte-Analysen." },
         { q: "Welche BMW Modelle werden bei der BMW Codierung unterstützt?", a: "Wir bieten BMW Codierung in Berlin gezielt für Modelle der F- und G-Serie (z. B. 1er, 2er, 3er, 4er, 5er, X- und M-Modelle) — darunter Komfortfunktionen, digitale Anzeigen und weitere rechtlich zulässige Anpassungen." },
         { q: "Bietet ihr mobile Fahrzeugdiagnose in Berlin an?", a: "Ja. Mobiler Service in Berlin und Umgebung – Anfahrtskosten auf Anfrage. Alternativ vereinbaren wir gerne einen Termin an unserem Standort in 12159 Berlin – Friedenau." },
-        { q: "Ist Fahrzeugcodierung sicher und rechtlich zulässig?", a: "Ja. Vor jeder Änderung erstellen wir ein vollständiges Backup der Steuergeräte. Alle Arbeiten sind reversibel, bleiben innerhalb der Herstellerparameter und erfolgen ausschließlich im Rahmen der gesetzlichen Vorschriften." },
+        { q: "Ist Fahrzeugcodierung sicher und rechtlich zulässig?", a: "Die Umsetzbarkeit hängt von Modell, Ausstattung und Funktion ab. Wir prüfen die Zulässigkeit vorab und sichern die verfügbaren Originaldaten. Falls eine Änderung eine Abnahme erfordert, besprechen wir das vor der Umsetzung." },
+        { q: "Brauche ich einen Termin?", a: "Ja, bitte vereinbaren Sie Ihren Termin per WhatsApp oder Telefon, damit wir die passende Diagnose oder Codierung für Ihr Fahrzeug vorbereiten können." },
+        { q: "Verliere ich die Garantie?", a: "Garantiebedingungen hängen vom Hersteller und der konkreten Änderung ab. Eine Codierung kann Garantieansprüche beeinflussen. Bitte klären Sie dies vorab mit dem Garantiegeber; wir besprechen die geplanten Änderungen mit Ihnen." },
         { q: "Wie lange dauert ein Termin und wie buche ich?", a: "Einzelne Codierungen oder Fehlerauslesungen dauern meist 15–30 Minuten, umfassende ODIS Diagnosen oder Retrofit-Codierungen 1–2 Stunden. Termine vereinbaren wir am schnellsten per WhatsApp oder Telefon." },
       ],
     },
@@ -203,21 +206,21 @@ const dict = {
       eyebrow: "Preise / Leistungen",
       title1: "VCDS, ODIS & BMW Codierung",
       title2: "— transparente Festpreise.",
-      desc: "Alle Leistungen erfolgen in 12159 Berlin – Friedenau oder als mobiler Service in Berlin und Umgebung (Anfahrtskosten auf Anfrage) — mit originaler VCDS-Hardware, ODIS Fahrzeugdiagnose für VW, Audi, Skoda und Seat sowie BMW Codierung für die F- und G-Serie. Backup vor jeder Codierung inklusive.",
+      desc: "Alle Leistungen erfolgen in 12159 Berlin – Friedenau oder als mobiler Service in Berlin und Umgebung (Anfahrtskosten auf Anfrage) — mit originaler VCDS-Hardware, ODIS Fahrzeugdiagnose für VW, Audi, Skoda und Seat sowie BMW Codierung für die F- und G-Serie. Backup vor jeder Codierung inklusive. Die aufgeführten Preise gelten für die bisherigen VAG-Leistungen; ODIS Fahrzeugdiagnose und BMW Codierung bieten wir auf Anfrage an.",
       vat: "Kein Ausweis der Umsatzsteuer, da Kleinunternehmer gemäß § 19 Abs. 1 UStG.",
       inquire: "Anfragen",
       waPrefix: "Hallo GD3, ich interessiere mich für:",
       badges: ["VCDS, ODIS & BMW F-/G-Serie", "Backup vor jeder Codierung", "Mobiler Service – Anfahrtskosten auf Anfrage"],
       footerCopy: "© 2026 GD3 Codierung · 12159 Berlin – Friedenau",
       products: [
-        { title: "VCDS / ODIS Komplettauslesung", price: "20,00 €", body: "Vollständiges Auslesen aller Steuergeräte, ausführlicher Fehlerspeicher-Report und Beratung zu sinnvollen nächsten Schritten — für VAG-Modelle (VCDS/ODIS) und BMW.", tags: ["VCDS", "ODIS", "Diagnose"] },
-        { title: "Hidden Features Freischaltung", price: "ab 25,00 €", body: "Freischaltung versteckter Komfortfunktionen für VW, Audi, Skoda, Seat sowie BMW F- & G-Serie: Coming/Leaving-Home, Abbiegelicht, Anzeigen u. v. m.", tags: ["VAG", "BMW F/G"] },
+        { title: "VCDS Komplettauslesung", price: "20,00 €", body: "Vollständiges Auslesen aller Steuergeräte, ausführlicher Fehlerspeicher-Report und Beratung zu sinnvollen nächsten Schritten.", tags: ["Diagnose", "Report"] },
+        { title: "Hidden Features Freischaltung", price: "ab 25,00 €", body: "Freischaltung versteckter Komfortfunktionen: Coming/Leaving-Home, Abbiegelicht, Spurhalter-Erinnerung, Menüsprachen u. v. m.", tags: ["Coding"] },
         { title: "Digital Cockpit Aktivierung", price: "ab 30,00 €", body: "Aktivierung erweiterter Ansichten und Layouts im Virtual Cockpit (Audi) bzw. Active Info Display (VW/Skoda/Seat).", tags: ["Infotainment"] },
         { title: "Apple CarPlay & Android Auto", price: "70,00 €", body: "Softwareseitige Freischaltung von Apple CarPlay und Android Auto auf kompatiblen MIB2/MIB3-Systemen.", tags: ["Infotainment", "Retrofit"] },
         { title: "Retrofit-Codierung", price: "ab 50,00 €", body: "Codierung nach Hardware-Nachrüstung: Tempomat, Parksensoren, Multifunktionslenkrad, Rückfahrkamera, Ambientebeleuchtung.", tags: ["Retrofit"] },
         { title: "Fehlercode-Analyse & Löschung", price: "20,00 €", body: "Präzise Interpretation komplexer Fehlerbilder, gezielte Diagnose und Löschen behobener Einträge — ohne unnötigen Teiletausch.", tags: ["Diagnose"] },
         { title: "Steuergerät-Anpassung", price: "ab 30,00 €", body: "Anpassung einzelner Steuergeräte-Parameter nach Werkstattbesuch, Batteriewechsel oder Modulaustausch.", tags: ["Coding"] },
-        { title: "ODIS Tiefendiagnose & BMW F-/G-Serie Individuell", price: "auf Anfrage", body: "Geführte ODIS Fahrzeugdiagnose, individuelle BMW F- & G-Serie Codierung oder Sonderwünsche — schreiben Sie uns kurz Ihr Fahrzeug für ein transparentes Angebot.", tags: ["ODIS", "BMW F/G", "Custom"] },
+        { title: "Individuelle Konfiguration", price: "auf Anfrage", body: "Sie haben einen speziellen Wunsch? Schreiben Sie uns kurz Ihr Fahrzeug und die gewünschte Änderung — Sie erhalten einen Festpreis.", tags: ["Custom"] },
       ],
     },
   },
@@ -232,7 +235,7 @@ const dict = {
       backHome: "← Home",
     },
     banner: {
-      text: "Mobile service in Berlin and surrounding area – travel costs on request.",
+      text: mobileServiceDescriptions.en,
     },
     hero: {
       badge: "VCDS · ODIS · BMW F & G Series · 12159 Berlin – Friedenau",
@@ -262,7 +265,7 @@ const dict = {
       title1: "Independent specialist in Berlin.",
       title2: "Precision in diagnostics & coding.",
       p1: "GD3 Codierung is your independent local specialist for vehicle diagnostics and coding in 12159 Berlin – Friedenau. Focused on VCDS, ODIS vehicle diagnostics for VW, Audi, Skoda and Seat, and BMW F & G series coding — personal, transparent and without dealership markups.",
-      p2: "Every vehicle gets the time it needs. Before every coding we back up the original control unit data; all work is reversible, TÜV-compliant and within legal regulations.",
+      p2: "Every vehicle gets the time it needs. We check requested changes against your model, equipment and applicable regulations, and save available original data before coding. Safety and emissions protection functions are not disabled.",
       onSite: "Mobile service",
       onSiteTitle1: "Mobile service in",
       onSiteTitle2: "Berlin and surrounding area",
@@ -291,7 +294,9 @@ const dict = {
         { q: "What is the difference between VCDS and ODIS vehicle diagnostics?", a: "VCDS is ideal for fast diagnostics, fault readouts and coding on VW, Audi, Skoda and Seat. ODIS additionally enables deep, manufacturer-level guided diagnostics for complex fault patterns and control unit analysis." },
         { q: "Which BMW models are supported for coding?", a: "We offer BMW coding in Berlin specifically for F and G series models (such as 1, 2, 3, 4, 5, X and M series) — including comfort features, digital displays and legally compliant customisations." },
         { q: "Do you offer mobile vehicle diagnostics in Berlin?", a: "Yes. Mobile service in Berlin and surrounding area – travel costs on request. Alternatively, appointments by arrangement are available at 12159 Berlin – Friedenau." },
-        { q: "Is vehicle coding safe and legally compliant?", a: "Yes. Before every change we create a full backup of your control units. All adjustments are reversible, stay within manufacturer parameters and comply with applicable regulations." },
+        { q: "Is vehicle coding safe and legally compliant?", a: "Feasibility depends on your model, equipment and the requested feature. We check legal requirements beforehand and save available original data. Any required inspection is discussed before implementation." },
+        { q: "Do I need an appointment?", a: "Yes, please arrange an appointment via WhatsApp or phone so we can prepare the right diagnostics or coding for your vehicle." },
+        { q: "Will I lose my warranty?", a: "Warranty terms depend on the manufacturer and the specific modification. Coding may affect warranty claims. Please check with your warranty provider beforehand; we discuss planned changes with you." },
         { q: "How long does an appointment take and how do I book?", a: "Individual codings or fault readouts usually take 15–30 minutes, while deep ODIS diagnostics or retrofits take 1–2 hours. Booking is fastest via WhatsApp or phone." },
       ],
     },
@@ -381,21 +386,21 @@ const dict = {
       eyebrow: "Pricing / Services",
       title1: "VCDS, ODIS & BMW Coding",
       title2: "— transparent flat rates.",
-      desc: "All services are performed at 12159 Berlin – Friedenau or via mobile service in Berlin and surrounding area (travel costs on request) — with genuine VCDS hardware, ODIS vehicle diagnostics for VW, Audi, Skoda and Seat, and BMW F & G series coding. Backup before every coding included.",
+      desc: "All services are performed at 12159 Berlin – Friedenau or via mobile service in Berlin and surrounding area (travel costs on request) — with genuine VCDS hardware, ODIS vehicle diagnostics for VW, Audi, Skoda and Seat, and BMW F & G series coding. Backup before every coding included. Listed prices apply to the existing VAG services; ODIS diagnostics and BMW coding are quoted on request.",
       vat: "VAT is not shown as we are a small business under § 19 (1) UStG.",
       inquire: "Inquire",
       waPrefix: "Hi GD3, I'm interested in:",
       badges: ["VCDS, ODIS & BMW F/G Series", "Backup before every coding", "Mobile service – travel costs on request"],
       footerCopy: "© 2026 GD3 Codierung · 12159 Berlin – Friedenau",
       products: [
-        { title: "VCDS / ODIS Full Readout", price: "€20.00", body: "Complete readout of all control units, detailed fault memory report and advice on sensible next steps — for VAG models (VCDS/ODIS) and BMW.", tags: ["VCDS", "ODIS", "Diagnostics"] },
-        { title: "Hidden Features Unlock", price: "from €25.00", body: "Unlocking of hidden comfort features for VW, Audi, Skoda, Seat and BMW F & G series: Coming/Leaving-Home, cornering light, displays and more.", tags: ["VAG", "BMW F/G"] },
+        { title: "VCDS Full Readout", price: "€20.00", body: "Complete readout of all control units, detailed fault memory report and advice on sensible next steps.", tags: ["Diagnostics", "Report"] },
+        { title: "Hidden Features Unlock", price: "from €25.00", body: "Unlocking of hidden comfort features: Coming/Leaving-Home, cornering light, lane assist reminder, menu languages and more.", tags: ["Coding"] },
         { title: "Digital Cockpit Activation", price: "from €30.00", body: "Activation of extended views and layouts in Virtual Cockpit (Audi) or Active Info Display (VW/Skoda/Seat).", tags: ["Infotainment"] },
         { title: "Apple CarPlay & Android Auto", price: "€70.00", body: "Software-side unlock of Apple CarPlay and Android Auto on compatible MIB2/MIB3 systems.", tags: ["Infotainment", "Retrofit"] },
         { title: "Retrofit Coding", price: "from €50.00", body: "Coding after hardware retrofit: cruise control, park sensors, multifunction steering wheel, reversing camera, ambient lighting.", tags: ["Retrofit"] },
         { title: "Fault Code Analysis & Clearing", price: "€20.00", body: "Precise interpretation of complex fault patterns, targeted diagnostics and clearing of resolved entries — no unnecessary parts replacement.", tags: ["Diagnostics"] },
         { title: "Control Unit Adaptation", price: "from €30.00", body: "Adjustment of individual control unit parameters after a workshop visit, battery replacement or module swap.", tags: ["Coding"] },
-        { title: "ODIS Deep Diagnostics & Custom BMW F/G Coding", price: "on request", body: "Guided ODIS vehicle diagnostics, custom BMW F & G series coding or special requests — send us your vehicle details for a transparent quote.", tags: ["ODIS", "BMW F/G", "Custom"] },
+        { title: "Custom Configuration", price: "on request", body: "Have a special request? Send us your vehicle and the desired change — you'll get a flat quote.", tags: ["Custom"] },
       ],
     },
   },

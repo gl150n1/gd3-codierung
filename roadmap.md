@@ -1,8 +1,10 @@
 # Roadmap
 
-- [x] Remove erroneous Google Reviews section files (`google-reviews.tsx`, `reviews.functions.ts`)
-- [ ] Remove Google Reviews import/usage from homepage (`src/routes/index.tsx`)
-- [ ] Add ODIS Fahrzeugdiagnose prominently next to VCDS and highlight BMW Codierung (F- & G-Serie) across homepage, contact vehicle selector, and translations (`src/routes/index.tsx`, `src/lib/i18n.ts`)
-- [ ] Update location to `12159 Berlin – Friedenau` and replace all free-travel wording with „Mobiler Service in Berlin und Umgebung – Anfahrtskosten auf Anfrage.“ across all pages (`index.tsx`, `preise.tsx`, `impressum.tsx`, `datenschutz.tsx`, `i18n.ts`)
-- [ ] Update SEO metadata, structured data (JSON-LD), `__root.tsx`, `robots.txt`, `sitemap.xml`, and `llms.txt` for Google and AI search engines (ChatGPT, Gemini, Perplexity)
-- [ ] Verify build, check rendered pages in headless browser, and commit changes
+- [x] Remove the erroneous Google Reviews section and its API files.
+- [x] Present VCDS, ODIS Fahrzeugdiagnose and BMW F-/G-Serie Codierung prominently within the existing homepage design.
+- [x] Include BMW F-/G-Serie in the existing dependent vehicle selector; preserve contact, theme, language, FAQ and price functionality.
+- [x] Update all location references to 12159 Berlin – Friedenau and replace free-travel claims with mobile service and travel costs on request.
+- [x] Update leaf metadata, business structured data, robots.txt, sitemap and llms.txt for public crawler access; omit unconfirmed coordinates, reviews and price claims.
+- [x] Preserve existing eight VAG prices; request quotes for ODIS and BMW rather than invent prices.
+- [x] Run business-rule tests and verify public pages, BMW contact-form link, language persistence, theme and mobile layout.
+- [ ] Complete the new legal address in Impressum and Datenschutz — waiting for the user's Berlin street and house number; no address was invented.
