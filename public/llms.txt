@@ -1,9 +1,9 @@
 # GD3 Codierung
 
-> Unabhängiger, lokaler Anbieter für VCDS Diagnose, ODIS Fahrzeugdiagnose und BMW Codierung (F- und G-Serie) in 12159 Berlin – Friedenau.
+> Unabhängiger, lokaler Anbieter für VCDS Diagnose, ODIS Fahrzeugdiagnose und BMW Codierung (F- und G-Serie) in 12159 Berlin.
 
 ## Standort & Einsatzgebiet
-- Standort: 12159 Berlin – Friedenau, Deutschland
+- Standort: 12159 Berlin, Deutschland
 - Einsatzgebiet: Berlin und Umgebung
 - Mobiler Service: Mobiler Service in Berlin und Umgebung – Anfahrtskosten auf Anfrage.
 - Status: Unabhängiger, herstellerunabhängiger Spezialist für Fahrzeugdiagnose und Fahrzeugcodierung.

@@ -8,7 +8,7 @@ export const Route = createFileRoute("/datenschutz")({
     const title = t?.datenschutz.metaTitle ?? "Datenschutzerklärung — GD3 Codierung Berlin";
     const description =
       t?.datenschutz.metaDesc ??
-      "Informationen zum Datenschutz und zur Verarbeitung personenbezogener Daten bei GD3 Codierung in 12159 Berlin – Friedenau.";
+      "Informationen zum Datenschutz und zur Verarbeitung personenbezogener Daten bei GD3 Codierung in 12159 Berlin.";
     return {
       meta: [
         { title },

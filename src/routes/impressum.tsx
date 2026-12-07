@@ -8,7 +8,7 @@ export const Route = createFileRoute("/impressum")({
     const title = t?.impressum.metaTitle ?? "Impressum — GD3 Codierung Berlin";
     const description =
       t?.impressum.metaDesc ??
-      "Impressum und Anbieterkennzeichnung von GD3 Codierung, Glison Doci, 12159 Berlin – Friedenau.";
+      "Impressum und Anbieterkennzeichnung von GD3 Codierung, Glison Doci, 12159 Berlin.";
     return {
       meta: [
         { title },
@@ -54,7 +54,7 @@ function Impressum() {
           <p className="text-base leading-relaxed">
             Glison Doci<br />
             GD3 Codierung<br />
-            12159 Berlin – Friedenau<br />
+            12159 Berlin<br />
             Deutschland
           </p>
         </section>
@@ -81,7 +81,7 @@ function Impressum() {
           <h2 className="text-sm font-mono uppercase tracking-widest text-muted-foreground">{t.impressum.sectionContent}</h2>
           <p className="text-base leading-relaxed">
             Glison Doci<br />
-            12159 Berlin – Friedenau
+            12159 Berlin
           </p>
         </section>
 

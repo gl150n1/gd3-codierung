@@ -40,7 +40,7 @@ export const Route = createFileRoute("/")({
       {
         name: "keywords",
         content:
-          "VCDS Berlin, ODIS Berlin, ODIS Diagnose Berlin, BMW Codierung Berlin, BMW F-Serie Codierung, BMW G-Serie Codierung, Fahrzeugcodierung Berlin, Fahrzeugdiagnose Berlin, Audi und VW Codierung Berlin, Mobile Fahrzeugdiagnose Berlin, 12159 Berlin Friedenau",
+          "VCDS Berlin, ODIS Berlin, ODIS Diagnose Berlin, BMW Codierung Berlin, BMW F-Serie Codierung, BMW G-Serie Codierung, Fahrzeugcodierung Berlin, Fahrzeugdiagnose Berlin, Audi und VW Codierung Berlin, Mobile Fahrzeugdiagnose Berlin, 12159 Berlin",
       },
       { name: "robots", content: "index, follow, max-snippet:-1, max-image-preview:large" },
       { property: "og:title", content: "VCDS, ODIS & BMW Codierung Berlin | GD3 Codierung" },
@@ -72,11 +72,10 @@ export const Route = createFileRoute("/")({
               name: "GD3 Codierung",
               url: "https://gd3-codierung.lovable.app/",
               description:
-                "Unabhängiger lokaler Anbieter in 12159 Berlin – Friedenau für VCDS Berlin, ODIS Fahrzeugdiagnose Berlin, BMW Codierung (F- und G-Serie), Audi und VW Codierung sowie mobile Fahrzeugdiagnose in Berlin und Umgebung. Mobiler Service in Berlin und Umgebung – Anfahrtskosten auf Anfrage.",
+                "Unabhängiger lokaler Anbieter in 12159 Berlin für VCDS Berlin, ODIS Fahrzeugdiagnose Berlin, BMW Codierung (F- und G-Serie), Audi und VW Codierung sowie mobile Fahrzeugdiagnose in Berlin und Umgebung. Mobiler Service in Berlin und Umgebung – Anfahrtskosten auf Anfrage.",
               address: businessAddress,
               areaServed: [
                 { "@type": "City", name: "Berlin" },
-                { "@type": "Place", name: "Berlin-Friedenau" },
                 { "@type": "AdministrativeArea", name: "Berlin und Umgebung" },
               ],
               telephone: "+49 1573 4685334",
@@ -607,7 +606,7 @@ function Footer() {
             <span className="text-[10px] font-mono text-muted-foreground uppercase tracking-widest">{t.footer.contact}</span>
             <a href="mailto:gd3.codierung@gmail.com" className="text-sm hover:text-accent-blue transition-colors">gd3.codierung@gmail.com</a>
             <a href="tel:+4915734685334" className="text-sm hover:text-accent-blue transition-colors">+49 1573 4685334</a>
-            <span className="text-sm text-muted-foreground">12159 Berlin – Friedenau, DE</span>
+            <span className="text-sm text-muted-foreground">12159 Berlin, DE</span>
           </div>
           <div className="flex flex-col gap-3">
             <span className="text-[10px] font-mono text-muted-foreground uppercase tracking-widest">{t.footer.legal}</span>
@@ -618,7 +617,7 @@ function Footer() {
         </div>
         <div className="mt-12 pt-6 border-t border-hairline flex flex-wrap justify-between items-center gap-2">
           <span className="text-[10px] font-mono text-zinc-600">{t.footer.copyright}</span>
-          <span className="text-[10px] font-mono text-zinc-600">12159 Berlin – Friedenau</span>
+          <span className="text-[10px] font-mono text-zinc-600">12159 Berlin</span>
         </div>
       </div>
     </footer>

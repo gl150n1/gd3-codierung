@@ -10,13 +10,13 @@ export const Route = createFileRoute("/preise")({
       {
         name: "description",
         content:
-          "Transparente Preise für VCDS Diagnose, ODIS Fahrzeugdiagnose, Audi & VW Codierung sowie BMW F- & G-Serie Codierung in 12159 Berlin – Friedenau. Mobiler Service in Berlin und Umgebung – Anfahrtskosten auf Anfrage.",
+          "Transparente Preise für VCDS Diagnose, ODIS Fahrzeugdiagnose, Audi & VW Codierung sowie BMW F- & G-Serie Codierung in 12159 Berlin. Mobiler Service in Berlin und Umgebung – Anfahrtskosten auf Anfrage.",
       },
       { name: "robots", content: "index,follow" },
       { property: "og:title", content: "Preise — VCDS, ODIS & BMW Codierung Berlin | GD3 Codierung" },
       {
         property: "og:description",
-        content: "Transparente Preise für VCDS, ODIS Fahrzeugdiagnose und BMW Codierung in 12159 Berlin – Friedenau.",
+        content: "Transparente Preise für VCDS, ODIS Fahrzeugdiagnose und BMW Codierung in 12159 Berlin.",
       },
       { property: "og:url", content: "https://gd3-codierung.lovable.app/preise" },
       { property: "og:type", content: "website" },
